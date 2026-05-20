@@ -1,0 +1,123 @@
+body {
+    background-color: black;
+    margin: 0;
+}
+
+h1 {
+    color: #e9d491;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+p {
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #e9d491;
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 80px;
+}
+
+#inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px;
+}
+
+.foto-advogada {
+    width: 500px;
+    border-radius: 20px;
+}
+
+.logo {
+    width: 450px;
+    height: 450px;
+}
+
+.botao-whatsapp {
+    display: inline-block;
+
+    background-color: #25D366;
+
+    color: white;
+
+    width: 200px;
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    cursor: pointer;
+}
+
+.botao-whatsapp:hover {
+    background-color: white;
+
+    color: black;
+
+    transform: scale(1.05);
+}
+/*/* RESPONSIVO */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 20px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    #inicio {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 40px 20px;
+    }
+
+    .foto-advogada {
+        width: 100%;
+
+        max-width: 350px;
+
+        margin-top: 30px;
+    }
+
+    .logo {
+        width: 250px;
+        height: 250px;
+    }
+}
